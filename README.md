@@ -118,6 +118,9 @@ I'm looking to contribute as a **Backend Developer, Technology Analyst or in app
 ## 💌 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/santiago-restrepo-arismendy/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
   <a href="https://github.com/hacksan1000">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
