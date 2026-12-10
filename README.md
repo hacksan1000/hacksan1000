@@ -27,7 +27,7 @@ I'm looking to contribute as a **Backend Developer, Technology Analyst or in app
 - ⚙️ **Software Developer — Automation & Integrations** — Softgic · May 2026 – Present
   Backend services in NestJS and Angular interfaces with automated TypeScript tests, versioned database migrations with Flyway, intelligent automations with n8n and AI, and integration of third-party REST APIs.
 - 🚀 **Co-founder** — Zelviq Software & Tech · Nov 2025 – Present
-  Custom software, electronic invoicing, online booking, websites and brand identity for small and medium businesses, with the full cycle from requirements to delivery and user manual. Work includes bank statement extractors, a real-estate CRM, a sales dashboard, tax-return automation, and an educational demo at the Innovamente 2026 fair.
+  Custom software, electronic invoicing, online booking, websites and brand identity for small and medium businesses, with the full cycle from requirements to delivery and user manual. Work includes bank statement extractors, a real-estate CRM, a sales dashboard, tax-return reminder automation, a 3D accident reconstructor, and an educational demo at the Innovamente 2026 fair.
 - 🏗️ **Architecture Analyst** — Blackbird Labs · Dec 2025 – Mar 2026
   Microservices, API integration, observability and telemetry analysis, dependency vulnerability assessment and technical documentation, in an agile team.
 - 🛡️ **Developer & Cybersecurity Technician** — Exfitco S.A.S · Jun 2024 – Jul 2025
@@ -84,7 +84,7 @@ I'm looking to contribute as a **Backend Developer, Technology Analyst or in app
 
 ### ⚙️ Automation, DevOps & Observability
 <p align="left">
-  <img src="https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-logo.png" width="48" alt="n8n"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" alt="Docker"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" alt="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" alt="GitHub"/>
